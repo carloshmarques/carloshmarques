@@ -30,16 +30,19 @@
 - 🌱 A aprofundar conhecimentos em **[Tecnologia 1, Tecnologia 2]**
 - 💡 Focado em construir soluções sólidas, mesmo quando o desafio exige esforço extra
 
+---
 
 ### 🛠️ Tecnologias e Ferramentas
-- **Linguagens:** `[Ex: Python, JavaScript, SQL]`
-- **Frameworks & Web:** `[Ex: React, Node.js, HTML/CSS]`
-- **Ferramentas:** `[Ex: Git, Docker, VS Code]`
+- **Linguagens:** `Python, JavaScript, SQL`
+- **Frameworks & Web:** `React, Node.js, HTML/CSS`
+- **Ferramentas:** `Git, Docker, VS Code`
+---
 
 ### 📌 Projetos em Destaque
-- **[Nome do Projeto 1](https://github.com)** — Breve descrição de uma linha sobre o que faz.
-- **[Nome do Projeto 2](https://github.com)** — Breve descrição de uma linha sobre o que faz.
+- **[hydra-core](https://github.com)** — Núcleo central da arquitetura Hydra (C# Core, Console, WinForms e drivers de ambiente).
+- **[Life Cycle Hub](https://wixsite.com)** — Estúdio de criação de projetos e serviços focado em desenvolvimento pessoal e soluções web.
 
+---
 
 ### 📫 Onde me encontrar
 - **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
@@ -47,12 +50,7 @@
 - **Website:** [://wixsite.com](https://://wixsite.com)
 - **YouTube:** [://youtube.com](https://www.://youtube.com)
 
-
-
-
-
 ---
-
 
 ## ⚖️📝 **License and Changelog**
 

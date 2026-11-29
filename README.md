@@ -24,19 +24,16 @@
 </div>
 
 ---
-
 ### 🚀 Sobre mim
-- 🔭 Atualmente a trabalhar em **[Nome do projeto ou área atual]**
-- 🌱 A aprofundar conhecimentos em **[Tecnologia 1, Tecnologia 2]**
+- 🔭 Atualmente a desenvolver a arquitetura **[hydra-core](https://github.com)** e o projeto **[Life Cycle Hub](https://wixsite.com)**
+- 🌱 A aprofundar conhecimentos em **arquitetura de software, C#/.NET e desenvolvimento web**
 - 💡 Focado em construir soluções sólidas, mesmo quando o desafio exige esforço extra
 
----
-
 ### 🛠️ Tecnologias e Ferramentas
-- **Linguagens:** `Python, JavaScript, SQL`
-- **Frameworks & Web:** `React, Node.js, HTML/CSS`
+- **Linguagens:** `C#, Python, JavaScript, SQL`
+- **Frameworks & Web:** `.NET, WinForms, React, Node.js, HTML/CSS`
 - **Ferramentas:** `Git, Docker, VS Code`
----
+
 
 ### 📌 Projetos em Destaque
 - **[hydra-core](https://github.com/carloshmarques/hydra-core)** — Núcleo central da arquitetura Hydra (C# Core, Console, WinForms e drivers de ambiente).

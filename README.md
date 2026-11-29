@@ -2,11 +2,17 @@
 <!-- Write your README.md file. Build something amazing! This README.md template can guide you to build your project documentation, but feel free to modify it as you wish 🥰 -->
 # 🔥 **carloshmarques/carloshmarques**
 
+
+<h1 align="center">Olá, sou o Carlos Marques 👋</h1>
+
+<p align="center">
+  <em>Desenvolvedor | Entusiasta de tecnologia e resolução de problemas complexos e aparentemente desconexos</em>
+</p>
 <div align="center">
   <!-- Change your logo -->
-  <a href="https://github.com/carloshmarques/carloshmarques">
-    <img width="100%" src="https://i.imgur.com/SVvgxJF.png" alt="@carloshmarques/carloshmarques's logo">
-  </a>
+ <p align="center">
+  <img src="docs/images.jpg" alt="We do these things not because they are easy, but because they are hard - John F. Kennedy" width="70%" />
+</p>
   <br>
   <a href="https://github.com/carloshmarques/carloshmarques/issues">
     <img src="https://img.shields.io/github/issues/carloshmarques/carloshmarques?color=0088ff&style=for-the-badge&logo=github" alt="carloshmarques/carloshmarques's issues"/>
@@ -14,88 +20,39 @@
   <a href="https://github.com/carloshmarques/carloshmarques/pulls">
     <img src="https://img.shields.io/github/issues-pr/carloshmarques/carloshmarques?color=0088ff&style=for-the-badge&logo=github"  alt="carloshmarques/carloshmarques's pull requests"/>
   </a>
+
 </div>
 
 ---
 
-## 🤔 **About the project**
+### 🚀 Sobre mim
+- 🔭 Atualmente a trabalhar em **[Nome do projeto ou área atual]**
+- 🌱 A aprofundar conhecimentos em **[Tecnologia 1, Tecnologia 2]**
+- 💡 Focado em construir soluções sólidas, mesmo quando o desafio exige esforço extra
 
-* <!-- ... [WHY DID YOU CREATED THIS PROJECT?, MOTIVATION, PURPOSE, DESCRIPTION, OBJECTIVES, etc] -->
 
----
+### 🛠️ Tecnologias e Ferramentas
+- **Linguagens:** `[Ex: Python, JavaScript, SQL]`
+- **Frameworks & Web:** `[Ex: React, Node.js, HTML/CSS]`
+- **Ferramentas:** `[Ex: Git, Docker, VS Code]`
 
-## ⚡ **Installation**
+### 📌 Projetos em Destaque
+- **[Nome do Projeto 1](https://github.com)** — Breve descrição de uma linha sobre o que faz.
+- **[Nome do Projeto 2](https://github.com)** — Breve descrição de uma linha sobre o que faz.
 
-* <!-- ... [SHOW HOW YOUR PROJECT IS INSTALLED] -->
 
----
+### 📫 Onde me encontrar
+- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
+- **Facebook:** [://facebook.com](https://www.facebook.com/profile.php?id=100035130284903)
+- **Website:** [://wixsite.com](https://://wixsite.com)
+- **YouTube:** [://youtube.com](https://www.://youtube.com)
 
-## 🚀 **Usage**
 
-* <!-- ... [SHOW HOW YOUR PROJECT IS USED] -->
 
----
 
-## 🌲 **Project tree**
-
-<!-- ... [SHOW YOUR PROJECT TREE HERE IF USEFUL] -->
-
----
-
-## 📝 **Additional notes**
-
-* <!-- ... [ADD ADDITIONAL NOTES] -->
 
 ---
 
-## 📸 **Screenshots**
-
-<!-- ... [SOME DESCRIPTIVE IMAGES] -->
-
----
-
-## 🍰 **Supporters and donators**
-
-<!-- Change your small logo -->
-<a href="https://github.com/carloshmarques/carloshmarques">
-  <img alt="@carloshmarques/carloshmarques's brand logo without text" align="right" src="https://i.imgur.com/3qK1sie.png" width="18%" />
-</a>
-
-
-We are currently looking for new donators to help and maintain this project! ❤️
-
-By donating, you will help the development of this project, and *you will be featured in this carloshmarques's README.md*, so everyone can see your kindness and visit your content ⭐.
-
-<a href="https://github.com/sponsors/carloshmarques"> <!-- MODIFY THIS LINK TO YOUR MAIN DONATING SITE IF YOU ARE NOT IN THE GITHUB SPONSORS PROGRAM -->
-  <img src="https://img.shields.io/badge/Sponsor-carloshmarques/carloshmarques-blue?logo=github-sponsors&style=for-the-badge&color=red">
-</a>
-
-<!-- LINK TO YOUR DONATING PAGES HERE -->
-
----
-
-carloshmarques was generated from *[Josee9988/project-template](https://github.com/Josee9988/project-template)* 📚
-
----
-
-## 🕵️ Extra recommendations
-
-* <!-- If you recommend installing anything special, or if you recommend using X thing for the good use of your project...-->
-
----
-
-## 🎉 Was the web helpful? Help us raise these numbers up
-
-[![GitHub followers](https://img.shields.io/github/followers/carloshmarques.svg?style=social)](https://github.com/carloshmarques)
-[![GitHub stars](https://img.shields.io/github/stars/carloshmarques/carloshmarques.svg?style=social)](https://github.com/carloshmarques/carloshmarques/stargazers)
-[![GitHub watchers](https://img.shields.io/github/watchers/carloshmarques/carloshmarques.svg?style=social)](https://github.com/carloshmarques/carloshmarques/watchers)
-[![GitHub forks](https://img.shields.io/github/forks/carloshmarques/carloshmarques.svg?style=social)](https://github.com/carloshmarques/carloshmarques/network/members)
-<!-- MODIFY THIS LINK TO YOUR MAIN DONATING SITE IF YOU ARE NOT IN THE GITHUB SPONSORS PROGRAM -->
-[![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=github-sponsors&color=red&style=social)](https://github.com/sponsors/carloshmarques)
-
-Enjoy! 😃
-
----
 
 ## ⚖️📝 **License and Changelog**
 

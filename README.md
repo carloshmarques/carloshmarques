@@ -39,16 +39,16 @@
 ---
 
 ### 📌 Projetos em Destaque
-- **[hydra-core](https://github.com)** — Núcleo central da arquitetura Hydra (C# Core, Console, WinForms e drivers de ambiente).
-- **[Life Cycle Hub](https://wixsite.com)** — Estúdio de criação de projetos e serviços focado em desenvolvimento pessoal e soluções web.
+- **[hydra-core](https://github.com/carloshmarques/hydra-core)** — Núcleo central da arquitetura Hydra (C# Core, Console, WinForms e drivers de ambiente).
+- **[Life Cycle Hub](https://carlosmhm.wixsite.com/lifeciclehub)** — Estúdio de criação de projetos e serviços focado em desenvolvimento pessoal e soluções web.
 
 ---
 
 ### 📫 Onde me encontrar
-- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
+- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/carlos-horta-155896432/)
 - **Facebook:** [://facebook.com](https://www.facebook.com/profile.php?id=100035130284903)
-- **Website:** [://wixsite.com](https://://wixsite.com)
-- **YouTube:** [://youtube.com](https://www.://youtube.com)
+- **Website:** [://wixsite.com](https://carlosmhm.wixsite.com/lifeciclehub)
+- **YouTube:** [://youtube.com](https://www.youtube.com/@carlos_h_marques)
 
 ---
 

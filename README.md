@@ -38,7 +38,7 @@
 ### 📌 Projetos em Destaque
 - **[hydra-core](https://github.com/carloshmarques/hydra-core)** — Núcleo central da arquitetura Hydra (C# Core, Console, WinForms e drivers de ambiente).
 - **[Life Cycle Hub](https://carlosmhm.wixsite.com/lifeciclehub)** — Estúdio de criação de projetos e serviços focado em desenvolvimento pessoal e soluções web.
-- **[Web Portfolio](https://github.io)** — Portefólio pessoal desenvolvido em HTML, SCSS e JavaScript.
+- **[Web Portfolio](https://carloshmarques.github.io/carloshmarques/dist/index.html)** — Portefólio pessoal desenvolvido em HTML, SCSS e JavaScript.
 
 ---
 

@@ -59,3 +59,9 @@ Watch the changes in the '**[CHANGELOG.md](CHANGELOG.md)**' file.
 ---
 
 _Made with a lot of ❤️❤️ by **[@carloshmarques](https://github.com/carloshmarques)**_
+
+
+### 🙌 Special Thanks
+
+* **[freeCodeCamp.org](https://freecodecamp.org)** & **[Sass Tutorial for Beginners](https://youtube.com)** — For the clean HTML, SCSS & JavaScript portfolio layout structure.
+

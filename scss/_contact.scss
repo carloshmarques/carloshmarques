@@ -10,14 +10,17 @@
     flex-direction: column;
     align-items: flex-start;
     /* Correção do Gradiente + Imagem (Separados por vírgula) */
-    background: 
-        linear-gradient(
-            to right,
-            rgba($primary-color, 0.6),
-            rgba($primary-color, 0.2) /* Correção: Removido o rgba duplicado */
-        ), /* <--- Correção: Esta vírgula é obrigatória para separar o gradiente da imagem */
-        url('../img/bg.jpg') center  center;
-    background-size: cover;
+            background: 
+    linear-gradient(
+        to right,
+        rgba($primary-color, 0.85),
+        rgba($primary-color, 0.65)
+    ),
+    url('../img/typewriter.jpg') center center;
+background-size: cover;
+
+
+
 
 
     h2 {

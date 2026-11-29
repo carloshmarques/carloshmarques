@@ -1,0 +1,115 @@
+@use "sass:color";
+@use "config" as *;
+
+.projects {
+    padding-bottom: 2rem;
+
+    &__bio-image {
+        height: 30vh;
+        width: 100%;
+        background: linear-gradient(
+            to right,
+            rgba($primary-color, 0.9),
+            rgba($primary-color, 0.3)
+        ), 
+        url('../img/bg.jpg') center center;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        padding: 2rem; 
+
+        .text-secondary {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+    }
+
+    &__items {
+        width: 60vw;
+        margin: 2rem auto 0 auto; 
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap: 2rem;
+    }
+
+    &__item {
+        position: relative;
+        border-bottom: 5px solid $secondary-color;
+        overflow: hidden;
+        cursor: pointer;
+
+        img {
+            width: 100%;
+        }
+
+        // Cortina escura (Overlay)
+        &::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: $primary-color; 
+            opacity: 0;
+            @include transition-ease;
+        }
+
+        // CONTROLADOR DO HOVER: Controla tudo o que acontece ao passar o rato no CARD
+        &:hover {
+            &::after {
+                top: 0;
+                opacity: 0.9;
+            }
+
+            // Esconde/Mostra o contentor dos botões
+            .projects__btns {
+                opacity: 1;
+            }
+
+            // Força a cor do texto do botão a mudar para laranja
+            .projects__btn {
+                color: $text-color !important;
+            }
+        }
+    }
+
+    // CORREÇÃO: Afastado de __item. Este é o contentor dos botões que começa invisível
+    &__btns {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        text-align: center;
+        opacity: 0; // CORRIGIDO: Começam totalmente escondidos!
+        @include transition-ease;
+    }
+
+    // CORREÇÃO: Isolado corretamente sob a raiz .projects para gerar .projects__btn
+    &__btn {
+        color: set-text-color($secondary-color); 
+        padding: 0.5rem;
+        @include transition-ease;
+
+        i {
+            margin-right: 0.5rem;
+        }
+    }
+} 
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+}
+footer{
+    transform: 
+    rotate(90deg)
+    translate(-3rem, -5rem);
+}
+

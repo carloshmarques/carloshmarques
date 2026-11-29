@@ -1,0 +1,36 @@
+@use "sass:color";
+@use "config" as *;
+
+.contact {
+    height: 100%;
+    padding-top: 20vh; /* Alterado para 100vh para garantir que ocupa a altura total do ecrã */
+    overflow: hidden;
+    padding-left: 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* Correção do Gradiente + Imagem (Separados por vírgula) */
+    background: 
+        linear-gradient(
+            to right,
+            rgba($primary-color, 0.6),
+            rgba($primary-color, 0.2) /* Correção: Removido o rgba duplicado */
+        ), /* <--- Correção: Esta vírgula é obrigatória para separar o gradiente da imagem */
+        url('../img/bg.jpg') center  center;
+    background-size: cover;
+
+
+    h2 {
+     font-size: 3rem;
+     margin-bottom: 2rem;
+
+    }
+
+    &__list{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap:2rem;
+        font-size: 1.5rem   
+    }
+
+}

@@ -1,0 +1,33 @@
+@use "config" as *;
+
+.home {
+    height: 100%;
+    padding-top: 40vh; /* Alterado para 100vh para garantir que ocupa a altura total do ecrã */
+    overflow: hidden;
+    align-items: center;
+    text-align: center;
+    /* Correção do Gradiente + Imagem (Separados por vírgula) */
+    background: 
+        linear-gradient(
+            to right,
+            rgba($primary-color, 0.6),
+            rgba($primary-color, 0.2) /* Correção: Removido o rgba duplicado */
+        ), /* <--- Correção: Esta vírgula é obrigatória para separar o gradiente da imagem */
+        url('../img/bg.jpg') center center;
+    background-size: cover;
+
+
+    &__name {
+        font-size: 5rem;
+        padding-bottom: 1rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+
+        border-bottom: 2px solid set-text-color($primary-color);
+
+        &--last {
+            color:$secondary-color;
+            font-weight: 700;
+        }
+    }
+}

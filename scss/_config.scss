@@ -1,0 +1,21 @@
+@use "sass:color";
+$primary-color: #272727;
+$secondary-color: #ff6527;
+$text-color: #fff;
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+}
+
+@mixin transition-ease {
+    transition: all 0.5s ease-in-out;
+}
+
+@function set-text-color($color){
+    @if (color.channel($color, "lightness", $space: hsl) > 40%){
+        @return #000;
+    } @else {
+        @return #fff;
+    }
+}
